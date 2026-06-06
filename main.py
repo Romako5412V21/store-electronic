@@ -105,24 +105,24 @@ while True:
                    ON ordes.product_id = products.product_id""")
     check = cursor.fechall()[0]
 
-if choice == "11":
-  cursor.executu(""" SELECT products.category, COUNT(*)
+  if choice == "11":
+    cursor.executu(""" SELECT products.category, COUNT(*)
                  FROM orders
                  INNER JOIN products
                  ON orders.product_id = producta.product_id
                  GROUP BY products.category
                  ORDER BY COUNT(*) DESC
                  LIMIT 1""")
-  category = cursor.fechone()[0]
-  print(category)
-if choise == "12":
-  corsor.execute(""" SELECT category,COUNT(*)
+    category = cursor.fechone()[0]
+    print(category)
+  if choise == "12":
+    corsor.execute(""" SELECT category,COUNT(*)
                  FROM products
                  GROUP BY category""")
-  result = cursor.fechall()[0]
-  print(result)
+    result = cursor.fechall()[0]
+    print(result)
 
-if choice == "13":
-  break 
+  if choice == "13":
+    break 
 
 con.close()
