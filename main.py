@@ -98,7 +98,7 @@ while True:
     for i in result:
       print(f"{i[0]} {1[1]} - {i[2]} замовлень")
       
-  if choice = "10":
+  if choice == "10":
     cursor.execute("""SELECT AVG(products.price * orders.quantity
                    FROM orders
                    INNER JOIN products
